@@ -700,8 +700,9 @@
           <li class="menu-list-item" data-shape="2"><a href="#bench" class="nav-link"><span class="nav-link-num">02</span><span class="nav-link-text">Live Bench</span></a></li>
           <li class="menu-list-item" data-shape="3"><a href="#titration-stop" class="nav-link"><span class="nav-link-num">03</span><span class="nav-link-text">Equipment Tour</span></a></li>
           <li class="menu-list-item" data-shape="4"><a href="#platform" class="nav-link"><span class="nav-link-num">04</span><span class="nav-link-text">Capabilities</span></a></li>
-          <li class="menu-list-item" data-shape="5"><a href="#pricing" class="nav-link"><span class="nav-link-num">05</span><span class="nav-link-text">Pricing</span></a></li>
-          <li class="menu-list-item" data-shape="2"><a href="#team" class="nav-link"><span class="nav-link-num">06</span><span class="nav-link-text">Team</span></a></li>
+          <li class="menu-list-item" data-shape="5"><a href="#download-desktop" class="nav-link"><span class="nav-link-num">05</span><span class="nav-link-text">Desktop App (Free)</span></a></li>
+          <li class="menu-list-item" data-shape="1"><a href="#pricing" class="nav-link"><span class="nav-link-num">06</span><span class="nav-link-text">Pricing</span></a></li>
+          <li class="menu-list-item" data-shape="2"><a href="#team" class="nav-link"><span class="nav-link-num">07</span><span class="nav-link-text">Team</span></a></li>
         </ul>
         <div class="mt-12 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs text-[#86868b]" data-menu-fade>
           <span>Virtual Chemistry Lab for Schools &amp; Students</span>
@@ -741,16 +742,21 @@
           A photorealistic 3D chemistry laboratory inside your browser. Run real titrations, thermal reactions, and distillation—with zero reagent costs or lab hazards.
         </p>
 
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-5">
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="#download-desktop" class="btn-rainbow-wrap">
+            <span class="btn-rainbow-inner inline-flex items-center gap-2">
+              <i data-lucide="download" class="w-4 h-4 text-[#64d2ff]"></i>
+              <span>Download Desktop (Free)</span>
+            </span>
+          </a>
           <a href="#bench" class="btn-chrome-bezel">
-            <span>Get Started</span>
+            <span>Try Browser Lab</span>
             <span class="btn-chevron"><i data-lucide="chevron-right" class="w-4 h-4"></i></span>
           </a>
-          <div class="btn-rainbow-wrap">
-            <button type="button" class="btn-rainbow-inner open-checkout-btn" data-plan="Schools & Colleges License" data-price="₹30,000">
-              <span>Get Unlimited Access</span>
-            </button>
-          </div>
+        </div>
+        <div class="mt-4 inline-flex items-center gap-3 px-4 py-1.5 rounded-full bg-black/55 border border-white/10 backdrop-blur-md text-[11px] font-mono-tech text-[#cbd5e1]">
+          <span class="w-2 h-2 rounded-full bg-[#30d158] animate-pulse"></span>
+          <span>Windows Installer · Free (₹0) · Auto-Updates · <strong id="hero-dl-count" class="text-white">0</strong> downloads</span>
         </div>
       </div>
 
@@ -1192,6 +1198,67 @@
       </div>
     </section>
 
+    <!-- 7b. FREE DESKTOP APP DOWNLOAD + AUTO-UPDATER + LIVE COUNTER -->
+    <section id="download-desktop" class="relative py-28 px-6 bg-black">
+      <div class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent"></div>
+      <div class="max-w-5xl mx-auto">
+        <div class="reveal-block apple-glass rounded-[32px] p-8 sm:p-12 border border-white/15 relative overflow-hidden">
+          <div class="pointer-events-none absolute -right-24 -top-24 w-72 h-72 rounded-full bg-[#38bdf8]/15 blur-[90px]"></div>
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-10 relative z-10">
+            <div class="max-w-xl">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#30d158]/15 border border-[#30d158]/35 text-[#30d158] text-[11px] font-mono-tech uppercase tracking-wider mb-4">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#30d158]"></span>
+                <span>100% Free Desktop Edition · Auto-Updating</span>
+              </div>
+              <h2 class="font-display text-3xl sm:text-5xl font-bold tracking-[-0.035em] text-white mb-4">
+                Download Alchemia for Windows.
+              </h2>
+              <p class="text-[15px] text-[#cbd5e1] leading-relaxed mb-6">
+                Run the full hyper-realistic 3D chemistry lab offline at 60 FPS with 74 reagents, 73+ reactions, AI Smart Glasses navigation, Liebig distillation, UV-Vis spectroscopy, and an interactive first-launch onboarding tour. New releases update automatically in the background.
+              </p>
+              <div class="grid sm:grid-cols-3 gap-3 mb-7 text-xs font-mono-tech">
+                <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-3.5">
+                  <div class="text-[#64748b] uppercase text-[10px]">Cost</div>
+                  <div class="text-white font-semibold mt-1 text-sm">Free Forever (₹0)</div>
+                </div>
+                <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-3.5">
+                  <div class="text-[#64748b] uppercase text-[10px]">Latest Build</div>
+                  <div id="desktop-version-label" class="text-[#64d2ff] font-semibold mt-1 text-sm">v1.1.1 · ~80 MB</div>
+                </div>
+                <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-3.5">
+                  <div class="text-[#64748b] uppercase text-[10px]">Total Downloads</div>
+                  <div class="text-[#30d158] font-semibold mt-1 text-sm tabular-nums"><span id="desktop-dl-count">0</span> installed</div>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center gap-4">
+                <a id="desktop-download-btn" href="/api/downloads?redirect=1" class="btn-chrome-bezel" download>
+                  <span>Download Alchemia Setup (.exe)</span>
+                  <span class="btn-chevron"><i data-lucide="download" class="w-4 h-4"></i></span>
+                </a>
+                <a href="https://github.com/iamHeroXD/alchemia-desktop/releases" target="_blank" rel="noopener"
+                   class="text-xs text-[#94a3b8] hover:text-white underline decoration-white/25 underline-offset-4 font-mono-tech transition-colors">
+                  All Releases &amp; macOS / Linux Builds &rarr;
+                </a>
+              </div>
+              <div class="mt-4 rounded-xl bg-white/[0.03] border border-white/10 px-4 py-2.5 text-[11.5px] text-[#94a3b8] flex flex-wrap items-center justify-between gap-2">
+                <span><strong class="text-[#cbd5e1]">Windows SmartScreen?</strong> Click <em class="text-white not-italic">"More info" &rarr; "Run anyway"</em> (unsigned open-source build).</span>
+                <a id="desktop-sha-link" href="https://github.com/iamHeroXD/alchemia-desktop/releases/latest/download/latest.yml" target="_blank" rel="noopener"
+                   class="font-mono-tech text-[10.5px] text-[#64d2ff] hover:underline">
+                  SHA-512: <span id="desktop-sha512">latest.yml</span>
+                </a>
+              </div>
+            </div>
+            <div class="lg:w-[300px] shrink-0 rounded-2xl bg-black/60 border border-white/10 p-5 space-y-3 text-xs text-[#cbd5e1]">
+              <div class="font-mono-tech text-[10.5px] uppercase tracking-widest text-[#64d2ff]">What happens after download</div>
+              <div class="flex items-start gap-2.5"><span class="font-mono-tech text-[#30d158]">01</span><span>Run <code id="desktop-setup-filename" class="text-white">Alchemia-Setup-1.1.1.exe</code> (creates Desktop shortcut).</span></div>
+              <div class="flex items-start gap-2.5"><span class="font-mono-tech text-[#30d158]">02</span><span>Guided 3-step onboarding tailors JEE, +1/+2, Research, or Hobby mode.</span></div>
+              <div class="flex items-start gap-2.5"><span class="font-mono-tech text-[#30d158]">03</span><span>Automatic background updates fetch &amp; install new builds seamlessly.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 8. PRICING -->
     <section id="pricing" class="relative py-32 px-6 bg-black">
       <div class="max-w-6xl mx-auto">
@@ -1199,6 +1266,11 @@
           <p class="text-[11px] font-mono-tech uppercase tracking-[0.24em] text-[#64d2ff] mb-3">07 · Transparent Licensing</p>
           <h2 class="font-display text-4xl sm:text-6xl font-bold tracking-[-0.04em] text-white mb-4">Simple, honest pricing.</h2>
           <p class="text-base text-[#94a3b8]">One flat license for individual learners or your entire institution. No hidden seat fees.</p>
+          <div class="mt-6 inline-flex flex-wrap items-center justify-center gap-2.5 px-4 py-2 rounded-2xl bg-[#30d158]/10 border border-[#30d158]/30 text-xs text-[#a7f3d0]">
+            <span class="font-semibold text-white">Desktop App is 100% Free Forever (&#8377;0)</span>
+            <span class="text-white/40">&middot;</span>
+            <span>Plans below are optional for Browser Cloud Classrooms, Instructor Live Monitoring &amp; LMS Auto-Grading.</span>
+          </div>
 
           <div class="inline-flex items-center gap-4 mt-9 px-5 py-2.5 rounded-full bg-white/[0.04] border border-white/10">
             <span class="text-sm font-medium text-white">Standard</span>
@@ -3705,12 +3777,44 @@
     accessModal?.addEventListener('click', (e) => { if (e.target === accessModal) closeModal(); });
     accessForm?.addEventListener('submit', (e) => { e.preventDefault(); const name = document.getElementById('input-name')?.value.trim() || 'Guest'; closeModal(); accessForm.reset(); showToast(`Welcome to Alchemia, ${name}! Onboarding confirmed.`); });
 
+    async function loadDesktopDownloads() {
+      const heroEl = document.getElementById('hero-dl-count');
+      const countEl = document.getElementById('desktop-dl-count');
+      const verEl = document.getElementById('desktop-version-label');
+      const dlBtn = document.getElementById('desktop-download-btn');
+      const shaEl = document.getElementById('desktop-sha512');
+      const fileEl = document.getElementById('desktop-setup-filename');
+      let currentCount = 0;
+
+      try {
+        const resp = await fetch('/api/downloads');
+        if (resp.ok) {
+          const data = await resp.json();
+          currentCount = Number(data.count || 0);
+          if (heroEl) heroEl.textContent = currentCount.toLocaleString();
+          if (countEl) countEl.textContent = currentCount.toLocaleString();
+          if (verEl && data.version) verEl.textContent = `v${data.version} · ${data.sizeMb || '80 MB'}`;
+          if (fileEl && data.version) fileEl.textContent = `Alchemia-Setup-${data.version}.exe`;
+          if (shaEl && data.sha512) shaEl.textContent = `${data.sha512.slice(0, 14)}...`;
+          if (dlBtn && data.downloadUrl) dlBtn.dataset.directUrl = data.downloadUrl;
+        }
+      } catch {}
+
+      dlBtn?.addEventListener('click', () => {
+        currentCount += 1;
+        if (heroEl) heroEl.textContent = currentCount.toLocaleString();
+        if (countEl) countEl.textContent = currentCount.toLocaleString();
+        showToast('Starting Alchemia Desktop download — Free & Auto-Updating!');
+      });
+    }
+
     window.addEventListener('load', () => {
       renderTestimonials();
       renderAlchemiaDitherFooter();
       initThreeLab();
       updateScrollMetrics();
       applyExperiment('copper');
+      loadDesktopDownloads();
     });
   </script>
 </body>
