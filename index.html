@@ -52,28 +52,7 @@
     .font-mono-tech { font-family: 'JetBrains Mono', monospace; }
 
     /* ===================================================================== */
-    /* 1. ORBITAL MOLECULAR LOADING SCREEN                                   */
-    /* ===================================================================== */
-    #preloader {
-      position: fixed; inset: 0; z-index: 10000; background: #040508;
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.65s ease;
-    }
-    #preloader.loaded { opacity: 0; visibility: hidden; pointer-events: none; }
-    .orbital-ring {
-      animation: orbitSpin 2.6s linear infinite;
-      transform-origin: center;
-    }
-    .orbital-ring-rev {
-      animation: orbitSpin 3.8s linear infinite reverse;
-      transform-origin: center;
-    }
-    @keyframes orbitSpin { to { transform: rotate(360deg); } }
-    .loader-bar-track { width: 220px; height: 2px; background: rgba(255,255,255,0.12); border-radius: 999px; overflow: hidden; }
-    .loader-bar-fill { width: 0%; height: 100%; background: linear-gradient(90deg, #38bdf8, #818cf8, #ffffff); border-radius: 999px; transition: width 0.2s ease-out; }
-
-    /* ===================================================================== */
-    /* 2. HOLD-TO-IGNITE BURN-PORTAL ENTRY GATE                              */
+    /* 1. HOLD-TO-IGNITE BURN-PORTAL ENTRY GATE                              */
     /* ===================================================================== */
     #entry-gate {
       position: fixed;
@@ -614,27 +593,7 @@
 <body class="entry-locked">
   <div id="vfx-screen-bloom" class="fixed inset-0 z-[5] pointer-events-none opacity-0 transition-opacity duration-300" style="background: radial-gradient(circle at 58% 48%, rgba(255,180,90,0.34) 0%, rgba(249,115,22,0.12) 40%, transparent 72%); mix-blend-mode: screen;"></div>
 
-  <!-- ===================== 1. ORBITAL MOLECULAR LOADING SCREEN ===================== -->
-  <div id="preloader" role="status" aria-label="Loading Alchemia 3D Chemistry Lab">
-    <div class="flex flex-col items-center gap-5">
-      <div class="relative w-20 h-20 flex items-center justify-center">
-        <svg class="w-20 h-20 absolute inset-0" viewBox="0 0 80 80" fill="none">
-          <ellipse class="orbital-ring" cx="40" cy="40" rx="34" ry="13" stroke="rgba(56,189,248,0.65)" stroke-width="1.4" transform="rotate(28 40 40)" />
-          <ellipse class="orbital-ring-rev" cx="40" cy="40" rx="34" ry="13" stroke="rgba(129,140,248,0.65)" stroke-width="1.4" transform="rotate(-32 40 40)" />
-          <circle cx="40" cy="40" r="3.5" fill="#ffffff" />
-        </svg>
-        <i data-lucide="flask-conical" class="w-5 h-5 text-[#64d2ff] relative z-10"></i>
-      </div>
-      <div class="flex items-baseline gap-3">
-        <span class="text-xl font-display font-semibold tracking-tight text-white">Alchemia</span>
-        <span id="loader-pct" class="font-mono-tech text-xs text-[#64d2ff]">00%</span>
-      </div>
-      <div class="loader-bar-track"><div id="loader-bar-fill" class="loader-bar-fill"></div></div>
-      <p id="loader-status" class="text-[11px] font-mono-tech text-[#86868b] tracking-widest uppercase">Synthesizing 3D laboratory…</p>
-    </div>
-  </div>
-
-  <!-- ===================== 2. HOLD-TO-IGNITE BURN-PORTAL ENTRY GATE ===================== -->
+  <!-- ===================== 1. HOLD-TO-IGNITE BURN-PORTAL ENTRY GATE ===================== -->
   <div id="entry-gate" role="dialog" aria-modal="true" aria-label="Enter Alchemia Laboratory">
     <canvas id="burn-portal-canvas"></canvas>
     <div id="entry-gate-ui">
@@ -1524,22 +1483,10 @@
     if (typeof lucide !== 'undefined') lucide.createIcons();
 
     // =========================================================================
-    // 0. ORBITAL PRELOADER + BURN-THROUGH PORTAL ENTRY EXPERIENCE
+    // 0. BURN-THROUGH PORTAL ENTRY EXPERIENCE (no loading animation)
     // =========================================================================
-    const preloader = document.getElementById('preloader');
-    const loaderFill = document.getElementById('loader-bar-fill');
-    const loaderPct = document.getElementById('loader-pct');
-    const loaderStatus = document.getElementById('loader-status');
-
-    function setLoaderProgress(pct, msg) {
-      if (loaderFill) loaderFill.style.width = pct + '%';
-      if (loaderPct) loaderPct.textContent = String(Math.round(pct)).padStart(2, '0') + '%';
-      if (loaderStatus && msg) loaderStatus.textContent = msg;
-    }
-    function finishLoader() {
-      setLoaderProgress(100, 'Ready to ignite');
-      setTimeout(() => { if (preloader) preloader.classList.add('loaded'); }, 280);
-    }
+    function setLoaderProgress() {}
+    function finishLoader() {}
 
     // ---- HOLD-TO-ENTER ORGANIC FLAME & PLASMA BURN-PORTAL ----
     (function setupBurnPortalGate() {
